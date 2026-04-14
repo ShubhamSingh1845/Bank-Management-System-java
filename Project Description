@@ -1,0 +1,69 @@
+# 🏦 Bank Management System
+
+## 📌 Project Description
+
+This is a Bank Management System developed using Core Java and MySQL. The system helps in managing basic banking operations like account creation, deposit, withdrawal, and customer records.
+
+---
+
+## 🚀 Features
+
+- Create Bank Account
+- Deposit Money
+- Withdraw Money
+- Check Balance
+- Manage Customer Records
+- Database Integration using JDBC
+
+---
+
+## 🛠️ Technologies Used
+
+- Java (Core Java)
+- MySQL
+- JDBC
+- VS Code / IntelliJ IDE
+
+---
+
+## 📂 Project Structure
+
+Bank-Management-System/
+│── src/
+│ ├── Main.java
+│ ├── Account.java
+│ ├── DatabaseConnection.java
+│── lib/
+│── README.md
+│── .gitignore
+
+---
+
+## ⚙️ How to Run
+
+1. Clone the repository
+2. Open in IDE (VS Code / IntelliJ)
+3. Setup MySQL database
+4. Update database credentials in code
+5. Run Main.java
+
+---
+
+## 💡 Future Improvements
+
+- GUI using Java Swing
+- Online Banking Features
+- Security Enhancements
+- User Authentication System
+
+---
+
+## 👨‍💻 Author
+
+Shubham Rajput
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
